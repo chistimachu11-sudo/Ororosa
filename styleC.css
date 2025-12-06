@@ -1,0 +1,154 @@
+/* --- 1. Reset y Estilos Base Minimalistas --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif; /* Fuente limpia y moderna */
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* Fondo blanco puro */
+    color: #333333; /* Texto gris oscuro/casi negro */
+    line-height: 1.6;
+}
+
+h1, h3 {
+    font-weight: 300; /* Fuentes más ligeras */
+    letter-spacing: 1px;
+}
+
+/* --- 2. Header y Footer --- */
+.header-minimal {
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 1px solid #eeeeee; /* Línea sutil */
+}
+
+.header-minimal h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.header-minimal p {
+    color: #666666;
+}
+
+.navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #fffc;
+    display: block;
+    font-weight: 600;
+}
+
+.navbar ul li a:hover {
+    color: #ce977b;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    display: none;
+}
+
+.footer-minimal {
+    text-align: center;
+    padding: 20px;
+    color: #999999;
+    font-size: 0.8em;
+    border-top: 1px solid #eeeeee;
+}
+
+/* --- 3. Diseño del Catálogo (Mobile First) --- */
+.catalogo-minimal {
+    display: grid;
+    /* En móvil: una sola columna */
+    grid-template-columns: 1fr; 
+    gap: 30px; /* Más espacio en blanco */
+    padding: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* --- 4. Estilos del Producto Individual (Vela) --- */
+.producto-vela {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #f0f0f0; /* Borde muy sutil */
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.producto-vela:hover {
+    /* Efecto sutil al pasar el ratón */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); 
+    transform: translateY(-2px);
+}
+
+.producto-vela img {
+    width: 100%;
+    max-height: 250px; /* Limita la altura de las imágenes en móvil */
+    object-fit: cover; /* Asegura que la imagen cubra el espacio sin distorsionarse */
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 0; /* Sin bordes redondeados para un look más limpio */
+}
+
+.producto-vela h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.3em;
+}
+
+.aroma-nota {
+    color: #999999;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.precio-vela {
+    font-size: 1.6em;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* --- 5. Botón Minimalista --- */
+.btn-minimal {
+    display: inline-block;
+    padding: 10px 25px;
+    text-decoration: none;
+    color: #333333; /* Texto casi negro */
+    border: 1px solid #333333; /* Borde negro para el efecto */
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-minimal:hover {
+    background-color: #333333;
+    color: #ffffff; /* Invierte los colores al pasar el ratón */
+}
+
+/* --- 6. Media Queries para Vistas más Grandes --- */
+
+@media (min-width: 600px) {
+    /* Tablet */
+    .catalogo-minimal {
+        /* Dos columnas */
+        grid-template-columns: 1fr 1fr; 
+    }
+}
+
+@media (min-width: 900px) {
+    /* Escritorio */
+    .catalogo-minimal {
+        /* Tres o cuatro columnas para más espacio en blanco */
+        grid-template-columns: repeat(3, 1fr); 
+    }
+}
